@@ -1,0 +1,25 @@
+{
+  "name": "personal-ai-employee",
+  "version": "0.1.0",
+  "description": "Autonomous AI Employee — local-first, agent-driven, human-in-the-loop",
+  "scripts": {
+    "start": "node orchestrator/orchestrator.js",
+    "start:watchers": "cd watchers && uv run start_watchers.py",
+    "test": "echo \"Run Phase 8 component tests manually\" && exit 0"
+  },
+  "keywords": [
+    "ai-agent",
+    "claude-code",
+    "obsidian",
+    "mcp",
+    "hackathon"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "chokidar": "^5.0.0",
+    "dotenv": "^17.3.1",
+    "node-cron": "^4.2.1"
+  }
+}

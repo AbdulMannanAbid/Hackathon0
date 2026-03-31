@@ -1,0 +1,29 @@
+# Secrets
+.env
+credentials.json
+token.json
+*.pickle
+playwright-session/
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Obsidian internals
+.obsidian/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs (keep structure, not content)
+vault/Logs/*.json
+
+# Python uv
+.python-version
+
+# Build
+dist/
+build/

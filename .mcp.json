@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "email-mcp": {
+      "command": "node",
+      "args": ["mcp-servers/email-mcp/index.js"],
+      "cwd": "."
+    },
+    "linkedin-mcp": {
+      "command": "node",
+      "args": ["mcp-servers/linkedin-mcp/index.js"],
+      "cwd": "."
+    }
+  }
+}
