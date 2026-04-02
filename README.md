@@ -1,6 +1,6 @@
 # Personal AI Employee
 
-> Your life on autopilot. Local-first, agent-driven, human-in-the-loop.
+> Life on autopilot. Local-first, agent-driven, human-in-the-loop.
 
 ![Python](https://img.shields.io/badge/Python-3.13+-blue?logo=python)
 ![Node.js](https://img.shields.io/badge/Node.js-24+-green?logo=node.js)
